@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { CalendarDaysIcon, LogOutIcon } from "lucide-react";
+import { CalendarDaysIcon, LogOutIcon, StethoscopeIcon } from "lucide-react";
 import { LoadFailure } from "@/components/appointment-states";
 import { Button } from "@/components/ui/button";
 import { getAdminSession } from "@/lib/admin-session";
@@ -20,6 +20,9 @@ export default async function AdminLayout({ children }: { children: ReactNode })
         <nav aria-label="Admin navigation" className="admin-nav">
           <Link href="/appointments" prefetch={false}>
             <CalendarDaysIcon aria-hidden="true" /> Appointments
+          </Link>
+          <Link href="/doctors" prefetch={false}>
+            <StethoscopeIcon aria-hidden="true" /> Doctors
           </Link>
         </nav>
       </aside>

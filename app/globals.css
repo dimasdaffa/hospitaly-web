@@ -131,7 +131,7 @@
 .admin-lockup strong, .admin-lockup small { display: block; }
 .admin-lockup strong { font-size: 1.0625rem; }
 .admin-lockup small { color: #ecd0db; font-weight: 400; letter-spacing: 0; }
-.admin-nav { margin-top: 2.35rem; }
+.admin-nav { display: flex; flex-direction: column; gap: .4rem; margin-top: 2.35rem; }
 .admin-nav a { display: flex; align-items: center; gap: .65rem; border-radius: .7rem; background: #fff2; min-height: 44px; padding-inline: .75rem; font-size: .875rem; font-weight: 550; transition: background .2s ease-out; }
 .admin-nav a:hover { background: #fff3; }
 .admin-nav svg { width: 1rem; flex: none; }
@@ -202,7 +202,8 @@
   .admin-layout { display: block; }
   .admin-sidebar { display: flex; justify-content: space-between; gap: .5rem; align-items: center; padding: .75rem 1rem; }
   .admin-lockup { margin: 0; }
-  .admin-nav { margin-top: 0; }
+  .admin-sidebar { flex-wrap: wrap; }
+  .admin-nav { flex-direction: row; flex-wrap: wrap; margin-top: 0; }
   .admin-nav a { padding-inline: .65rem; }
   .admin-topbar { min-height: 3.625rem; }
   .admin-main { padding-inline: 1rem; }
