@@ -1,6 +1,6 @@
 # Hospitaly Admin
 
-Internal admin panel for RS Permata Sehat. Admins can find appointments by patient, doctor, or reference, then review bookings and cancellation requests. The Doctors page supports search, pagination, and creating doctor accounts and directory profiles. The panel uses the same Vapor API as the Hospitaly iOS app.
+Internal admin panel for RS Permata Sehat. Admins can find appointments by patient, doctor, or reference, then review bookings and cancellation requests. The Doctors page supports search, pagination, creating doctor accounts, editing profiles, and uploading JPEG or PNG photos up to 3 MB. Removing a directory profile requires confirmation. Vapor protects profiles referenced by appointments, schedules, or clinical notes. The panel uses the same Vapor API as the Hospitaly iOS app.
 
 ## Run locally
 
